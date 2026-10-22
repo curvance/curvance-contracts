@@ -17,7 +17,7 @@ at [docs.curvance.com](https://docs.curvance.com).
 
 - [Foundry](https://book.getfoundry.sh/getting-started/installation)
   - Confirm with `forge -V`.
-- Node.js with Corepack or pnpm
+- Node.js 24.22.1 with Corepack or pnpm; run `nvm install && nvm use` to select the version pinned in `.nvmrc` and `.node-version` before installing dependencies or running scripts
   - `package.json` pins `pnpm@11.1.1`.
 - Git submodules
   - External Solidity dependencies live under `lib/`.
