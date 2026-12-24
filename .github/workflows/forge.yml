@@ -58,7 +58,7 @@ jobs:
       - name: Install Foundry
         id: install-foundry
         continue-on-error: true
-        uses: foundry-rs/foundry-toolchain@c7450ba673e133f5ee30098b3b54f444d3a2ca2d
+        uses: foundry-rs/foundry-toolchain@908c540300062bd5a7e473851cdb4282204cee09 # v1.9.1
         with:
           version: ${{ env.FOUNDRY_VERSION }}
           cache: false
@@ -70,7 +70,7 @@ jobs:
 
       - name: Install Foundry retry
         if: steps.install-foundry.outcome != 'success'
-        uses: foundry-rs/foundry-toolchain@c7450ba673e133f5ee30098b3b54f444d3a2ca2d
+        uses: foundry-rs/foundry-toolchain@908c540300062bd5a7e473851cdb4282204cee09 # v1.9.1
         with:
           version: ${{ env.FOUNDRY_VERSION }}
           cache: false
