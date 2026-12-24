@@ -2,7 +2,7 @@
   "name": "curvance-contracts",
   "version": "1.1.0",
   "main": "index.js",
-  "packageManager": "pnpm@11.1.1",
+  "packageManager": "pnpm@11.29.1",
   "engines": {
     "pnpm": ">=11.1.1 <12"
   },
