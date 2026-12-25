@@ -1,1 +1,5 @@
 minimumReleaseAge: 10080
+
+overrides:
+  "ethers>ws": 8.23.0
+  "@ethersproject/providers>ws": 8.23.0
